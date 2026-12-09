@@ -1,1 +1,12 @@
 <img src=x onerror="fetch('http://127.0.0.1:8088/title1')">ITX
+<script>
+  const ws = new WebSocket("ws://127.0.0.1:1234/");
+
+ws.onopen = () => {
+  console.log("已连接本机服务");
+};
+
+ws.onerror = () => {
+  console.log("本机服务没有运行");
+};
+</script>
